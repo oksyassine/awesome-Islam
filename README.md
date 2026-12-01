@@ -92,6 +92,7 @@ Your contributions are always welcome!
 #### Cross Platform
 - [aQuran](https://github.com/forabi/aQuran) : A mobile-optimized, cross-platform Quran app built with web technologies. http://forabi.github.io/aQuran
 - [Hadith Encyclopedia](https://github.com/fekracomputers/HadithEncyclopediaMobile) cross platform hadith app with coloring for narrators
+- [Waaiya](https://github.com/oksyassine/waaiya) : Removes music from any app's sound and keeps the voice and Quran recitation, live and on the device. Android, Linux and Windows.
 
 #### Android
 ##### Quran
